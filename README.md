@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=FF0000&center=true&vCenter=true&width=950&height=60&lines=Aspiring+Penetration+Tester;Enumerate+%E2%86%92+Exploit+%E2%86%92+Document;Breaking+things+in+the+lab%2C+so+I+can+help+secure+them)](https://github.com/NaeemF-ng)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=FF0000&center=true&vCenter=true&width=950&height=60&lines=Penetration+Tester;Enumerate+%E2%86%92+Exploit+%E2%86%92+Document;Breaking+things+in+the+lab%2C+so+I+can+help+secure+them)](https://github.com/NaeemF-ng)
 
 </div>
 
