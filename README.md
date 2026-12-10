@@ -1,23 +1,14 @@
 ```text
-              _.-----._
-            .'  .---.  '.
-         _.-'''''''''''''-._
-        (_ o  o  o o  o  o _)
-          '-.__       __.-'
-            /  /     \  \
-                : : :
-                : : :
-                : : :
-┌───────────────────────────────────┐
-│ ● ● ●                 msfconsole  │
-├───────────────────────────────────┤
-│ msf6 > use exploit/multi/handler  │
-│ msf6 exploit(multi/handler) > run │
-│ [*] Started reverse TCP handler   │
-│ [+] Meterpreter session 1 opened  │
-│ meterpreter > sysinfo             │
-│ meterpreter > _                   │
-└───────────────────────────────────┘
+                             ┌───────────────────────────────────┐
+        _.-----._            │ ● ● ●                 msfconsole  │
+      .'  .---.  '.          ├───────────────────────────────────┤
+   _.-'''''''''''''-._       │ msf6 > use exploit/multi/handler  │
+  (_ o  o  o o  o  o _)      │ msf6 exploit(multi/handler) > run │
+    '-.__       __.-'        │ [*] Started reverse TCP handler   │
+      /  /     \  \          │ [+] Meterpreter session 1 opened  │
+          : : :              │ meterpreter > sysinfo             │
+          : : :              │ meterpreter > _                   │
+          : : :              └───────────────────────────────────┘
 
        =[ aspiring penetration tester ]=
 + -- --=[ 7 lab projects | CTF writeups | always learning ]
@@ -37,7 +28,7 @@
 
 ---
 
-## 🖥️ msf6 > info about/me
+## msf6 > info about/me
 
 ```text
        Name: Naeem
@@ -49,27 +40,27 @@
 
 I'm passionate about cybersecurity and working toward a career as a **penetration tester**. I learn by doing: I build vulnerable lab environments, enumerate them methodically, and document every step of the attack chain, including *why* I made each decision.
 
-- 🧑‍💻 All of my projects are on my GitHub: [github.com/NaeemF-ng](https://github.com/NaeemF-ng)
-- 📝 I regularly publish CTF writeups on Medium: [medium.com/@n.fola19](https://medium.com/@n.fola19)
-- 🔒 Everything I do happens in isolated labs I own or in intentionally vulnerable machines.
+- All of my projects are on my GitHub: [github.com/NaeemF-ng](https://github.com/NaeemF-ng)
+- I regularly publish CTF writeups on Medium: [medium.com/@n.fola19](https://medium.com/@n.fola19)
+- Everything I do happens in isolated labs I own or in intentionally vulnerable machines.
 
 ---
 
-## 🎯 msf6 > show projects
+## msf6 > show projects
 
-> 👆 **Click any project name or the green "open" badge to jump straight to that repo.**
+> **Click any project name or the green "open" badge to jump straight to that repo.**
 
 | # | Project | What it demonstrates | Tools | Link |
 |:-:|---------|----------------------|-------|:----:|
-| 1 | [**Homelab Intro**](https://github.com/NaeemF-ng/Homelab-Intro-Project) | My safe, isolated lab: virtual machines, architecture, and configs | `VirtualBox` `Kali Linux` `Docker` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Homelab-Intro-Project) |
-| 2 | [**Open Ports & Services**](https://github.com/NaeemF-ng/open-ports-services-personalproject2) | Basic port scanning and service enumeration | `Nmap` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/open-ports-services-personalproject2) |
-| 3 | [**DVWA Web Enumeration**](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3) | Finding hidden directories and understanding what they expose | `Nmap` `ffuf` `Gobuster` `Nikto` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3) |
-| 4 | [**Brute-Force Attacks**](https://github.com/NaeemF-ng/Brute-force-personalproject4) | Weak and default credentials, and how poor authentication widens the attack surface | `Nmap` `DVWA` `OSINT` `Hydra` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Brute-force-personalproject4) |
-| 5 | [**Tomcat Attack Chain**](https://github.com/NaeemF-ng/Tomcat-Attack-Chain-personalproject5) | Vulnerable service to credential harvesting, SSH key extraction, and privilege escalation | `Nmap` `msfvenom` `Hydra` `Netcat` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Tomcat-Attack-Chain-personalproject5) |
-| 6 | [**Metasploit Operator Lab**](https://github.com/NaeemF-ng/Metapsloit-Operator-Lab-Project-6-) | Vulnerable Samba to Metasploit post-exploitation: credential discovery, network enumeration, privilege-escalation assessment, SSH persistence, cleanup | `Nmap` `Metasploit` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Metapsloit-Operator-Lab-Project-6-) |
-| 7 | [**Web to Root: Credential Reuse**](https://github.com/NaeemF-ng/web-to-root-credential-reuse) | A web misconfiguration escalated into full system compromise | `Nmap` `Gobuster` `Netcat` | [![open](https://img.shields.io/badge/open-▶-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/web-to-root-credential-reuse) |
+| 1 | [**Homelab Intro**](https://github.com/NaeemF-ng/Homelab-Intro-Project) | My safe, isolated lab: virtual machines, architecture, and configs | `VirtualBox` `Kali Linux` `Docker` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Homelab-Intro-Project) |
+| 2 | [**Open Ports & Services**](https://github.com/NaeemF-ng/open-ports-services-personalproject2) | Basic port scanning and service enumeration | `Nmap` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/open-ports-services-personalproject2) |
+| 3 | [**DVWA Web Enumeration**](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3) | Finding hidden directories and understanding what they expose | `Nmap` `ffuf` `Gobuster` `Nikto` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3) |
+| 4 | [**Brute-Force Attacks**](https://github.com/NaeemF-ng/Brute-force-personalproject4) | Weak and default credentials, and how poor authentication widens the attack surface | `Nmap` `DVWA` `OSINT` `Hydra` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Brute-force-personalproject4) |
+| 5 | [**Tomcat Attack Chain**](https://github.com/NaeemF-ng/Tomcat-Attack-Chain-personalproject5) | Vulnerable service to credential harvesting, SSH key extraction, and privilege escalation | `Nmap` `msfvenom` `Hydra` `Netcat` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Tomcat-Attack-Chain-personalproject5) |
+| 6 | [**Metasploit Operator Lab**](https://github.com/NaeemF-ng/Metapsloit-Operator-Lab-Project-6-) | Vulnerable Samba to Metasploit post-exploitation: credential discovery, network enumeration, privilege-escalation assessment, SSH persistence, cleanup | `Nmap` `Metasploit` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/Metapsloit-Operator-Lab-Project-6-) |
+| 7 | [**Web to Root: Credential Reuse**](https://github.com/NaeemF-ng/web-to-root-credential-reuse) | A web misconfiguration escalated into full system compromise | `Nmap` `Gobuster` `Netcat` | [![open](https://img.shields.io/badge/open-brightgreen?style=flat-square)](https://github.com/NaeemF-ng/web-to-root-credential-reuse) |
 
-### 🔗 Attack chains at a glance
+### Attack chains at a glance
 
 - **[Project 3: DVWA Web Enum](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3)**: `HTTP ► directory enumeration ► exposed/unnecessary directories`
 - **[Project 4: Brute-Force](https://github.com/NaeemF-ng/Brute-force-personalproject4)**: `exposed service ► weak/default creds ► foothold`
@@ -79,7 +70,7 @@ I'm passionate about cybersecurity and working toward a career as a **penetratio
 
 ---
 
-## 🧰 msf6 > show options
+## msf6 > show options
 
 <div align="center">
 
@@ -111,7 +102,7 @@ I'm passionate about cybersecurity and working toward a career as a **penetratio
 
 ---
 
-## 🧠 msf6 > run learning/current
+## msf6 > run learning/current
 
 ```text
 [*] Currently sharpening:
@@ -123,7 +114,7 @@ I'm passionate about cybersecurity and working toward a career as a **penetratio
 
 ---
 
-## 📫 msf6 > connect
+## msf6 > connect
 
 <div align="center">
 
