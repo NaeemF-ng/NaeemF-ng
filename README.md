@@ -26,7 +26,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FF41&center=true&vCenter=true&width=640&lines=Aspiring+Penetration+Tester;Enumerate+%E2%86%92+Exploit+%E2%86%92+Document;Breaking+things+in+the+lab%2C+so+I+can+help+secure+them)](https://github.com/NaeemF-ng)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=FF0000&center=true&vCenter=true&width=640&lines=Aspiring+Penetration+Tester;Enumerate+%E2%86%92+Exploit+%E2%86%92+Document;Breaking+things+in+the+lab%2C+so+I+can+help+secure+them)](https://github.com/NaeemF-ng)
 
 ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-0A0A0A?style=for-the-badge&logoColor=white)
