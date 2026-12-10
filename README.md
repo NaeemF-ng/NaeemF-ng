@@ -41,7 +41,7 @@
 I'm passionate about cybersecurity and working toward a career as a **penetration tester**. I learn by doing: I build vulnerable lab environments, enumerate them methodically, and document every step of the attack chain, including *why* I made each decision.
 
 - All of my projects are on my GitHub: [github.com/NaeemF-ng](https://github.com/NaeemF-ng)
-- I regularly publish CTF writeups on Medium: [medium.com/@n.fola19](https://medium.com/@n.fola19)
+- I publish CTF writeups on Medium: [medium.com/@n.fola19](https://medium.com/@n.fola19)
 - Everything I do happens in isolated labs I own or in intentionally vulnerable machines.
 
 ---
