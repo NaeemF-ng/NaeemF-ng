@@ -8,7 +8,7 @@
                  : : :
                  : : :
                  : : :
-       =[ aspiring penetration tester ]=
+       =[ Penetration Tester ]=
 + -- --=[ 7 lab projects | CTF writeups | always learning ]
 + -- --=[ authorized labs only. no exceptions. ]
 
