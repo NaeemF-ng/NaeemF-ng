@@ -38,6 +38,7 @@
        Name: Naeem
      Module: career/penetration_tester
    Platform: Linux, Windows, Web
+  Framework: MITRE ATT&CK (every project mapped)
        Rank: Excellent (and climbing)
     Mission: Break things in the lab so I can help secure them in the real world
 ```
@@ -46,18 +47,27 @@ I'm passionate about cybersecurity and working toward a career as a **penetratio
 
 - All of my projects are on my GitHub: [github.com/NaeemF-ng](https://github.com/NaeemF-ng)
 - I regularly publish CTF writeups on Medium: [medium.com/@n.fola19](https://medium.com/@n.fola19)
+- Every project is mapped to the MITRE ATT&CK Framework, so each step of an attack chain is tied to a real adversary tactic and technique.
 - Everything I do happens in isolated labs I own or in intentionally vulnerable machines.
 
 ---
 
 ## msf6 > show projects
 
-> **Click any project name to jump straight to that repo.**
+<div align="center">
+
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE_ATT%26CK-All_projects_mapped-B22222?style=for-the-badge)](https://attack.mitre.org/)
+
+</div>
+
+> **Every project below is mapped to the MITRE ATT&CK Framework. Click any project name to jump straight to that repo.**
+>
+> Tactics covered across the projects: Reconnaissance, Discovery, Initial Access, Credential Access, Privilege Escalation, Persistence.
 
 | # | Project | What it demonstrates | Tools |
 |:-:|---------|----------------------|-------|
 | 1 | [**Homelab Intro**](https://github.com/NaeemF-ng/Homelab-Intro-Project) | My safe, isolated lab: virtual machines, architecture, and configs | `VirtualBox` `Kali Linux` `Docker` |
-| 2 | [**Open Ports & Services**](https://github.com/NaeemF-ng/open-ports-services-personalproject2) | Basic port scanning and service enumeration | `Nmap` |
+| 2 | [**Open Ports & Services**](https://github.com/NaeemF-ng/open-ports-services-personalproject2) | Basic port scanning and service enumeration | `Nmap` `Metasploit` |
 | 3 | [**DVWA Web Enumeration**](https://github.com/NaeemF-ng/dvwa-web-enum-personal-project3) | Finding hidden directories and understanding what they expose | `Nmap` `ffuf` `Gobuster` `Nikto` |
 | 4 | [**Brute-Force Attacks**](https://github.com/NaeemF-ng/Brute-force-personalproject4) | Weak and default credentials, and how poor authentication widens the attack surface | `Nmap` `DVWA` `OSINT` `Hydra` |
 | 5 | [**Tomcat Attack Chain**](https://github.com/NaeemF-ng/Tomcat-Attack-Chain-personalproject5) | Vulnerable service to credential harvesting, SSH key extraction, and privilege escalation | `Nmap` `msfvenom` `Hydra` `Netcat` |
